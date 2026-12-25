@@ -1,0 +1,8 @@
+/* SATURNTYL dark-purple skin for Pterodactyl 1.15.x */
+:root{--st-bg:#090713;--st-panel:#141025;--st-panel2:#1b1530;--st-purple:#8b5cf6;--st-lilac:#c4b5fd;--st-text:#f5f3ff}
+body{background:var(--st-bg)!important;color:var(--st-text)}
+.sidebar,[class*=Sidebar],[class*=sidebar]{background:var(--st-panel)!important}
+input,textarea,select{border-radius:9px!important}
+button,[role=button]{border-radius:9px}
+a{color:var(--st-lilac)}
+[class*=primary],[class*=Primary]{border-color:var(--st-purple)!important}
